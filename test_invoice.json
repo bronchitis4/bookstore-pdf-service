@@ -1,0 +1,54 @@
+{
+  "order_id": "123e4567-e89b-12d3-a456-426614174000",
+  "invoice_number": "INV-12345678",
+  "created_at": "2025-12-12T14:30:00Z",
+  "customer": {
+    "full_name": "Іванов Іван Іванович",
+    "email": "ivan@example.com",
+    "phone": "+380501234567",
+    "address": {
+      "line1": "вул. Хрещатик, 1, кв. 42",
+      "line2": "під'їзд 2, поверх 5",
+      "city": "Київ",
+      "state": "Київська область",
+      "postal_code": "01001",
+      "country": "Україна"
+    }
+  },
+  "items": [
+    {
+      "number": 1,
+      "book_title": "Кобзар",
+      "author": "Тарас Шевченко",
+      "price": 250.00,
+      "quantity": 2,
+      "subtotal": 500.00
+    },
+    {
+      "number": 2,
+      "book_title": "Тіні забутих предків",
+      "author": "Михайло Коцюбинський",
+      "price": 180.00,
+      "quantity": 1,
+      "subtotal": 180.00
+    },
+    {
+      "number": 3,
+      "book_title": "Захар Беркут",
+      "author": "Іван Франко",
+      "price": 220.00,
+      "quantity": 1,
+      "subtotal": 220.00
+    }
+  ],
+  "totals": {
+    "items_count": 4,
+    "subtotal": 750.00,
+    "vat": 150.00,
+    "shipping": 50.00,
+    "total": 950.00,
+    "currency": "UAH"
+  },
+  "payment_method": "Готівка при отриманні",
+  "status": "Нове замовлення"
+}

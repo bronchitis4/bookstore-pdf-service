@@ -1,0 +1,28 @@
+# Build directories
+build/
+bin/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# External libraries (download separately)
+external/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
